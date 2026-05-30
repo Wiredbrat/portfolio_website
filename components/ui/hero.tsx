@@ -27,6 +27,7 @@ export default function Hero() {
               <Social title='LinkedIn' image='/linkedin-icon-logo.svg' href='https://www.linkedin.com/in/atul-verma-wired/'/>
               <Social title='Gmail' image='/gmail-icon.svg' href='https://mail.google.com/mail/?view=cm&fs=1&to=vermaatul291002@gmail.com&su=Hey%20Atul!'/>
               <Social title='LeetCode' image='/leetcode.svg' href='https://leetcode.com/u/TfkATLnNy6/'/>
+              <Social title='GeeksForGeeks' image='/geeksforgeeks.svg' href='https://www.geeksforgeeks.org/profile/vermaatuuzag?tab=activity'/>
             </div>
           </div>
           <div className="grid grid-rows-1 items-center px-6 lg:px-0 text-center lg:text-start lg:text-2xl text-gray-400 py-5 montserrat">
