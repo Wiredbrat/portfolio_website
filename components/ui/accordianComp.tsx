@@ -20,14 +20,14 @@ export function AccordionComp() {
       defaultValue=""
     >
       <AccordionItem value="item-1 ">
-        <AccordionTrigger 
-          className={`${isOpen ? 'text-green-600': ''}`} 
+        <AccordionTrigger
+          className={`${isOpen ? 'text-green-600': ''}`}
           onClick={() => {
-            SetIsOpen(!isOpen); 
+            SetIsOpen(!isOpen);
             SetIsOpen1(false);
             SetIsOpen2(false);
           }}>
-          Web Developer
+          Software Developer
         </AccordionTrigger>
         <AccordionContent className="flex flex-col gap-4 text-balance">
           <p className="">
@@ -39,10 +39,10 @@ export function AccordionComp() {
         </AccordionContent>
       </AccordionItem>
       <AccordionItem value="item-2">
-        <AccordionTrigger 
-          className={`${isOpen1 ? 'text-green-600': ''}`} 
+        <AccordionTrigger
+          className={`${isOpen1 ? 'text-green-600': ''}`}
           onClick={() => {
-            SetIsOpen1(!isOpen1); 
+            SetIsOpen1(!isOpen1);
             SetIsOpen2(false);
             SetIsOpen(false);
           }}>
@@ -52,14 +52,14 @@ export function AccordionComp() {
           <p>
             I Enjoy solving complex problems and writing clean, maintainable code.
           </p>
-         
+
         </AccordionContent>
       </AccordionItem>
       <AccordionItem value="item-3">
-        <AccordionTrigger 
-          className={`${isOpen2 ? 'text-green-600': ''}`} 
+        <AccordionTrigger
+          className={`${isOpen2 ? 'text-green-600': ''}`}
           onClick={() => {
-            SetIsOpen1(false); 
+            SetIsOpen1(false);
             SetIsOpen2(!isOpen2);
             SetIsOpen(false);
           }}>
@@ -72,7 +72,7 @@ export function AccordionComp() {
           <p>
             When I’m not coding, I’m probably exploring new technologies, trends or tech blogs.
           </p>
-          
+
         </AccordionContent>
       </AccordionItem>
     </Accordion>

@@ -7,11 +7,11 @@ export default function Projects() {
     <div className="border-t ">
 
       <div className="p-8 montserrat  max-w-[1100px] mx-auto">
-          <ShinyText 
-            text="My Work" 
-            disabled={false} 
-            speed={3} 
-            className='montserrat text-base lg:text-xl mb-2 text-purple-500' 
+          <ShinyText
+            text="My Work"
+            disabled={false}
+            speed={3}
+            className='montserrat text-base lg:text-xl mb-2 text-purple-500'
           />
           <p className="montserrat text-2xl lg:text-4xl font-medium mb-5">
             Projects
@@ -38,13 +38,13 @@ export default function Projects() {
               codeUrl="https://github.com/Wiredbrat/DemoCon-Website"
               liveUrl="https://democon2025.vercel.app/"
             />
-            {/* <ProjectCard
-              title="MoviesForDevs"
-              image="/projectImages/animania.png"
-              tagline="Deployed"
-              codeUrl="https://github.com/yourusername/moviesfordevs"
-              liveUrl="https://moviesfordevs.vercel.app"
-            /> */}
+            <ProjectCard
+              title="Nimbus Chat Application"
+              image="/projectImages/nimbus.png"
+              tagline="Chat application"
+              codeUrl="https://github.com/yourusername/chat-backend"
+              liveUrl="https://nimbuspro.vercel.app/"
+            />
           </div>
           <Button
             className='w-full my-6 h-12 rounded-2xl bg-transparent border border-zinc-800 hover:scale-105 duration-300 hover:rounded-full ease-in-out'
